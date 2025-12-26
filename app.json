@@ -1,0 +1,51 @@
+{
+  "name": "SIAKAD SMA OYA",
+  "description": "Sistem Informasi Akademik SMA OYA - Laravel Academic Information System",
+  "keywords": ["laravel", "php", "academic", "school", "siakad"],
+  "website": "https://github.com/username/siakad-sma-oya",
+  "repository": "https://github.com/username/siakad-sma-oya",
+  "logo": "https://laravel.com/img/logomark.min.svg",
+  "success_url": "/",
+  "scripts": {
+    "postdeploy": "php artisan migrate --force && php artisan db:seed --force"
+  },
+  "env": {
+    "APP_NAME": {
+      "description": "Application name",
+      "value": "SIAKAD SMA OYA"
+    },
+    "APP_ENV": {
+      "description": "Application environment",
+      "value": "production"
+    },
+    "APP_DEBUG": {
+      "description": "Debug mode",
+      "value": "false"
+    },
+    "APP_KEY": {
+      "description": "Application key",
+      "generator": "secret"
+    },
+    "LOG_CHANNEL": {
+      "description": "Log channel",
+      "value": "errorlog"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  },
+  "addons": [
+    "cleardb:ignite"
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/php"
+    },
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
